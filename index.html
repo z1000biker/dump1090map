@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D ADS-B Tracker - Piraeus</title>
+
+    <!-- CesiumJS from jsdelivr -->
+    <script src="https://cdn.jsdelivr.net/npm/cesium@1.104.0/Build/Cesium/Cesium.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/cesium@1.104.0/Build/Cesium/Widgets/widgets.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="cesiumContainer"></div>
+
+    <div id="ui-overlay">
+        <h1>ADS-B Tracker Piraeus</h1>
+        <div class="controls">
+            <button id="connectBtn">📡 Connect to dump1090</button>
+            <button id="simBtn">✈️ Simulation Mode</button>
+        </div>
+        <div id="status">Status: Disconnected</div>
+        <div id="aircraft-count">Aircraft: 0</div>
+    </div>
+
+    <script type="module" src="adsb_decoder.js"></script>
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>
